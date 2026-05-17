@@ -41,6 +41,16 @@ header .menu a {
 header .menu a:hover {
   border-bottom: 2px solid #fff;
 }
+header .menu .trading-nav {
+  background: rgba(242,117,7,0.15);
+  border-radius: 4px;
+  padding: 4px 12px;
+  border-bottom: 2px solid #F27507;
+}
+header .menu .trading-nav:hover {
+  background: #F27507;
+  border-bottom: 2px solid #F27507;
+}
 header .titlecontainer {
   display: flex;
   margin-top: 50px;

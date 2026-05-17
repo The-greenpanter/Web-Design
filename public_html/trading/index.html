@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Vollkorn+SC:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/normalize.css">
+    <link rel="stylesheet" href="../CSS/fontawesome.min.css">
+    <link rel="stylesheet" href="../CSS/porta.css">
+    <link rel="stylesheet" href="trading.css">
+    <script src="../jquery-3.6.1.min.js"></script>
+    <link rel="icon" type="image/x-icon" href="../img/1favicon.ico">
+    <title>Trading Algorítmico — The Green Panter</title>
+</head>
+<body>
+    <header class="encabezado encabezado--dark">
+        <div class="conteiner">
+            <nav class="menu">
+                <a href="../index.html" class="acercade">Inicio</a>
+                <a href="../index.html#Trabajos" class="Diseños">Proyectos</a>
+                <a href="../index.html#contacto" class="contacto">Contacto</a>
+            </nav>
+            <div class="titlecontainer">
+                <div class="texto">
+                    <h1 class="Tituloprincipal">Trading <h1 class="Tituloprincipal">Algorítmico</h1></h1>
+                    <h2 class="descripcion">Sistema M5 · 5 Pares Forex · 24/7</h2>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="main">
+
+        <!-- Descripción del sistema -->
+        <section class="Acercade trading-intro">
+            <div class="container">
+                <div class="generalInfo" style="width:100%; margin: 40px auto;">
+                    <h3 class="AcercaD">Sistema de Scalping Algorítmico</h3>
+                    <p>Motor de señales con scoring <span class="bold">0–6</span> basado en 7 indicadores técnicos (EMA, RSI, MACD, ATR, Bollinger, Stochastic, Volumen). Corre <span class="bold">24/7 en VPS</span> monitoreando 5 pares de forex en velas M5. Cada señal genera alerta por <span class="bold">WhatsApp + chart PNG</span>. El bridge con <span class="bold">Darwinex MT5</span> ejecuta órdenes automáticamente en demo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="trading-stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-num">5</span>
+                        <span class="stat-label">Pares activos</span>
+                        <span class="stat-detail">EUR/USD · GBP/USD · USD/JPY · USD/CAD · GBP/JPY</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">M5</span>
+                        <span class="stat-label">Temporalidad</span>
+                        <span class="stat-detail">Scalping intradía en velas de 5 minutos</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">7</span>
+                        <span class="stat-label">Indicadores</span>
+                        <span class="stat-detail">Scoring 0-6 con urgencia: POSIBLE / PROBABLE / CONFIRMADA</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">24/7</span>
+                        <span class="stat-label">Monitoreo</span>
+                        <span class="stat-detail">Bots systemd en VPS · sesiones London + NY</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stack técnico -->
+        <section class="trading-stack">
+            <div class="container">
+                <h3 class="titulo" style="color:#415AA6;">Stack Técnico</h3>
+                <div class="stack-grid">
+                    <div class="stack-item"><span class="stack-icon">🐍</span><span>Python 3.11</span></div>
+                    <div class="stack-item"><span class="stack-icon">📊</span><span>Twelve Data API</span></div>
+                    <div class="stack-item"><span class="stack-icon">⚡</span><span>pandas-ta</span></div>
+                    <div class="stack-item"><span class="stack-icon">🤖</span><span>MT5 DWXConnect</span></div>
+                    <div class="stack-item"><span class="stack-icon">☁️</span><span>VPS + systemd</span></div>
+                    <div class="stack-item"><span class="stack-icon">🔒</span><span>Cloudflare Tunnel</span></div>
+                    <div class="stack-item"><span class="stack-icon">📱</span><span>WhatsApp Alerts</span></div>
+                    <div class="stack-item"><span class="stack-icon">🏦</span><span>Darwinex Demo</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard live -->
+        <section class="trading-dashboard-section">
+            <div class="container">
+                <h3 class="titulo" style="color:#415AA6;">Dashboard en Vivo</h3>
+                <p class="dashboard-desc">Señales en tiempo real, historial de trades y análisis diario generados automáticamente por el sistema.</p>
+                <div class="dashboard-actions">
+                    <a href="https://trading.thegreenpanter.uk" target="_blank" class="btn-dashboard">
+                        Ver Dashboard Completo ↗
+                    </a>
+                </div>
+                <div class="dashboard-embed">
+                    <iframe
+                        src="https://trading.thegreenpanter.uk"
+                        title="Trading Dashboard - The Green Panter"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                    <div class="iframe-fallback">
+                        <p>El dashboard requiere conexión al VPS.</p>
+                        <a href="https://trading.thegreenpanter.uk" target="_blank">Abrirlo en nueva pestaña →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Arquitectura -->
+        <section class="trading-arch">
+            <div class="container">
+                <h3 class="titulo" style="color:#415AA6;">Arquitectura del Sistema</h3>
+                <div class="arch-flow">
+                    <div class="arch-step">
+                        <div class="arch-box arch-box--data">Twelve Data<br><small>WebSocket M5</small></div>
+                    </div>
+                    <div class="arch-arrow">→</div>
+                    <div class="arch-step">
+                        <div class="arch-box arch-box--engine">Signal Engine<br><small>Score 0-6</small></div>
+                    </div>
+                    <div class="arch-arrow">→</div>
+                    <div class="arch-step">
+                        <div class="arch-box arch-box--filter">Session + Risk<br><small>Gates</small></div>
+                    </div>
+                    <div class="arch-arrow">→</div>
+                    <div class="arch-step">
+                        <div class="arch-box arch-box--exec">MT5 Darwinex<br><small>Ejecución</small></div>
+                    </div>
+                </div>
+                <p class="arch-note">Fase 2 en planificación: arquitectura multi-agente con Redis Pub/Sub, PostgreSQL y OANDA REST API.</p>
+            </div>
+        </section>
+
+    </section>
+
+    <footer>
+        <section class="social-media">
+            <div class="container">
+                <a href="https://www.instagram.com/the.green_panter/" class="IG"><i class="fa-brands fa-instagram"></i></a>
+                <a href="" class="FB"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://github.com/The-greenpanter" class="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/juan-diego-peña-castillo-932396138/" class="Linkin"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </section>
+    </footer>
+</body>
+</html>
